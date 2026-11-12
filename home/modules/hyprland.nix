@@ -15,7 +15,12 @@
       monitor = [
         # "HDMI-A-2, highres, -2560x0, 1"
         "DP-2, highres, 0x0, 1"
-        "DP-1, highres, 2560x0, 1"
+        "DP-1, highres, 0x1440, 1"
+      ];
+
+      workspace = [
+        "1, monitor:DP-1, default:true"
+        "2, monitor:DP-2, default:true"
       ];
 
       exec-once = [
