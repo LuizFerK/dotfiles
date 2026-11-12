@@ -99,7 +99,7 @@
         "SUPER, Return, exec, kitty"
         "SUPER, q, killactive"
         "SUPER, D, global, caelestia:launcher"
-        "SUPER, SPACE, exec, hyprctl switchxkblayout sonix-usb-device next"
+        "SUPER, SPACE, exec, hyprctl switchxkblayout all next"
 
         "SUPER, E, exec, dolphin"
         "SUPER, F, fullscreen, 1"
