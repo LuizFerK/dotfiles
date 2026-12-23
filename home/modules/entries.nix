@@ -67,11 +67,11 @@ _:
     zelo = {
       name = "Zelo";
       comment = "Organizador pessoal do dia a dia";
-      exec = "google-chrome-stable --app=https://cash-app-xi-six.vercel.app/";
+      exec = "google-chrome-stable --app=https://zelo-app-dev.vercel.app/";
       icon = "/home/luiz/.dotfiles/assets/icons/zelo.png";
       terminal = false;
       categories = [ "Office" ];
-      settings.StartupWMClass = "chrome-cash-app-xi-six.vercel.app__-Default";
+      settings.StartupWMClass = "chrome-zelo-app-dev.vercel.app__-Default";
     };
   };
 }
