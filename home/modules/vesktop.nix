@@ -1,4 +1,14 @@
+{ config, ... }:
+
+let
+  vesktopDir = "${config.xdg.configHome}/vesktop";
+in
 {
+  # NOTE(LuizFerK): Vesktop rewrites its settings files at runtime, replacing the
+  # symlinks; without force, activation fails once a stale .backup exists.
+  home.file."${vesktopDir}/settings.json".force = true;
+  home.file."${vesktopDir}/settings/settings.json".force = true;
+
   programs.vesktop = {
     enable = true;
 
