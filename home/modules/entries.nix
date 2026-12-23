@@ -57,10 +57,21 @@ _:
 
     youtube = {
       name = "YouTube";
-      exec = "xdg-open https://www.youtube.com/";
+      exec = "google-chrome-stable --app=https://www.youtube.com/";
       icon = "/home/luiz/.dotfiles/assets/icons/youtube.png";
       terminal = false;
       categories = [ "AudioVideo" ];
+      settings.StartupWMClass = "chrome-www.youtube.com__-Default";
+    };
+
+    zelo = {
+      name = "Zelo";
+      comment = "Organizador pessoal do dia a dia";
+      exec = "google-chrome-stable --app=https://cash-app-xi-six.vercel.app/";
+      icon = "/home/luiz/.dotfiles/assets/icons/zelo.png";
+      terminal = false;
+      categories = [ "Office" ];
+      settings.StartupWMClass = "chrome-cash-app-xi-six.vercel.app__-Default";
     };
   };
 }
